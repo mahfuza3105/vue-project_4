@@ -9,23 +9,18 @@ import AnotherpopularNews from './components/Another-popularNews/PopularNews.vue
 <template>
   <Navbar />
 
-  
-  <div class="container">
-    <div class="main_section">
-      <MainContent />
-      <CardList />
-  
+  <main class="page-wrapper">
+    <section class="content-wrapper">
+      <div class="left-content">
+        <MainContent />
+        <CardList />
+      </div>
+      <div class="right-content">
+        <AnotherpopularNews />
+      </div>
+    </section>
+  </main>
 
-    </div>
-    
-    <div class="main-section">
-    
-    <AnotherpopularNews />
-    </div>
-
-  
-  
-  </div>
   <AppFooter />
 </template>
 
@@ -54,24 +49,47 @@ ul {
 }
 
 
-.main-section {
+.page-wrapper {
+  width: 100%;
   display: flex;
-  justify-content: center; 
-  align-items: flex-start; 
-  gap: 20px; 
+  justify-content: center;
+}
+
+
+.content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
   max-width: 1200px;
-  margin: 30px auto; 
   padding: 0 20px;
+  margin: 30px auto;
+}
+
+
+.left-content {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.right-content {
+  flex: 1.2;
 }
 
 
 @media screen and (max-width: 900px) {
-  .main-section {
+  .content-wrapper {
     flex-direction: column;
     align-items: center;
   }
-}
-.container{
-  display: flex;
+
+  .right-content {
+    width: 100%;
+    max-width: 500px;
+  }
 }
 </style>

@@ -55,13 +55,13 @@ const cards = [
   flex-direction: column;
   align-items: center;
   gap: 20px;
-  transform: scale(0.9); /* Уменьшает весь блок */
-  transform-origin: top center; /* Центрирует масштабирование */
+  transform: scale(0.9);
+  transform-origin: top center;
 }
 
 .main-content_information {
-  width: 400px; /* было 500px */
-  height: 36px; /* было 40px */
+  width: 400px; 
+  height: 36px; 
   background-color: #02a28f;
   color: #fff;
   border-radius: 10px;
@@ -81,7 +81,7 @@ const cards = [
   display: flex;
   flex-direction: column;
   gap: 15px;
-  max-width: 750px; /* было 900px */
+  max-width: 750px; 
   width: 100%;
 }
 
@@ -102,13 +102,13 @@ const cards = [
 }
 
 .card-img {
-  width: 40%; /* было 45% */
-  height: 120px; /* было 150px */
+  width: 40%; 
+  height: 120px;
   object-fit: cover;
 }
 
 .card-info {
-  width: 60%; /* было 55% */
+  width: 60%; 
   padding: 15px;
   display: flex;
   flex-direction: column;
@@ -141,10 +141,12 @@ const cards = [
   line-height: 1.4;
 }
 
-/* ====== Адаптив ====== */
+
 @media screen and (max-width: 768px) {
   .container {
     display: none;
   }
 }
+
+
 </style>
